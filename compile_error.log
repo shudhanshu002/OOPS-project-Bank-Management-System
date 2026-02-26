@@ -1,0 +1,38 @@
+g++ : In file included from src/1-Presentat
+ion/screens/Login/../BaseScreen.h:3:0,
+At line:1 char:1
++ g++ src/main.cpp -o main.exe 2>&1 | 
+out-file -encoding ascii compile_ ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified 
+   : (In file include...seScreen.h:3:0,:S  
+  tring) [], RemoteException
+    + FullyQualifiedErrorId : NativeComman 
+   dError
+ 
+                 from 
+src/1-Presentation/screens/Login/Login.h:4,
+                 from 
+src/1-Presentation/App.h:2,
+                 from src/main.cpp:1:
+src/1-Presentation/screens/Login/../../../.
+./include/Ui_Helpers/Ui_helpers.h:50:77: 
+error: 'INT_MIN' was not declared in this 
+scope
+     static int intField(string 
+label="Please enter a number : \n",int min 
+= INT_MIN, int max = INT_MAX,string 
+errorMsg="Number out of range!\n");
+                                           
+                                  ^~~~~~~
+src/1-Presentation/screens/Login/../../../.
+./include/Ui_Helpers/Ui_helpers.h:50:96: 
+error: 'INT_MAX' was not declared in this 
+scope
+     static int intField(string 
+label="Please enter a number : \n",int min 
+= INT_MIN, int max = INT_MAX,string 
+errorMsg="Number out of range!\n");
+                                           
+                                           
+          ^~~~~~~
