@@ -1,8 +1,8 @@
-# OOBS - Object Oriented Bank System
+# OOPS - Object Oriented Bank System
 
-**OOBS** is a robust C++ CLI application simulating a comprehensive Bank Management System. It features a tiered architecture and provides tools for managing clients, admins, transactions, and currencies with full data persistence.
+**OOPS** is a robust C++ CLI application simulating a comprehensive Bank Management System. It features a tiered architecture and provides tools for managing clients, admins, transactions, and currencies with full data persistence.
 
-![Project Cover](./doc/imgs/ProjectCover.png)
+
 
 ## 🚀 Key Features
 
@@ -49,8 +49,8 @@
 
 1. **Clone the Repository**
    ```bash
-   git clone https://github.com/sudhanshu/OOBS-Object_Oriented_Bank_System.git
-   cd OOBS-Object_Oriented_Bank_System
+   git clone https://github.com/shudhanshu002/OOPS-project-Bank-Management-System.git
+   cd OOPS-project-Bank-Management-System
    ```
 
 2. **Prepare the Database**
